@@ -662,7 +662,10 @@ code = "script bali;
 	sub adegadeg-bali saSapa-bali by saSapa-bali.post;
 	sub adegadeg-bali pa-bali by pa-bali.post;
 	sub adegadeg-bali paKapal-bali by paKapal-bali.post;
-	sub adegadeg-bali jaJera-bali by jaJera-bali.post;";
+	sub adegadeg-bali jaJera-bali by jaJera-bali.post;
+
+
+sub ";
 tag = pstf;
 },
 {
