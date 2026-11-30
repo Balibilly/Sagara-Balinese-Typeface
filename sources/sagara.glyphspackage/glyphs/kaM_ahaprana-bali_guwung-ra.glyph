@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "kaMahaprana-bali_guwung-ra";
 layers = (
 {
@@ -45,4 +46,5 @@ width = 1306;
 );
 metricLeft = "kaMahaprana-bali";
 metricRight = "kaMahaprana-bali";
+subCategory = "";
 }

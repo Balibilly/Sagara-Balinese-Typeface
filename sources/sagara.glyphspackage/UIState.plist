@@ -16,29 +16,29 @@ OPQRSTUVWXYZ
 abcdefghijklm
 nopqrstuvwxyz
 
-sm /zero.001  ᬳ  mu
-sm /zero.001  ᬦ  mu
-sm /zero.001  ᬭ  mu
-sm /zero.001  ᬓ  mu
-sm /zero.001  ᬤ  mu
-sm /zero.001  ᬢ  mu
-sm /zero.001  ᬮ  mu
-sm /zero.001  ᬕ  mu
-sm /zero.001  ᬧ  mu
-sm /zero.001  ᬯ  mu
-sm  /zero.001  ᬫ  mu
-sm  /zero.001  ᬗ  mu
-sm  /zero.001  ᬬ  mu
-sm  /zero.001  ᬡ  mu
-sm  /zero.001  ᬙ  mu
-sm  /zero.001  ᬟ  mu
-sm  /zero.001  ᬥ  mu
-sm  /zero.001  ᬠ  mu
-sm  /zero.001  ᭤  mu
-sm  /zero.001  ᭥  mu
-sm  /zero.001  ᭪  mu
+ᬳ
+ᬦ
+ᬭ
+ᬓ
+ᬤ
+ᬢ
+ᬮ
+ᬕ
+ᬧ
+ᬯ
+ᬫ
+ᬗ
+ᬬ
+ᬡ
+ᬙ
+ᬟ
+ᬥ
+ᬠ
+᭤
+᭥
+᭪
 
-sm  /zero.001  ᬏ mu
+ᬏ
 sm  /zero.001  ᬩ mu
 sm  /zero.001  ᬫ  mu
 sm  /zero.001  ᬚ  mu
@@ -260,7 +260,6 @@ a/g_a ra
 /S_a gara
 
 /S.ss01 ara ",
-"/g_a       ",
 "GRUP 1 ra-bali.below01
 ᬭ
 ᬏ
@@ -448,7 +447,7 @@ GRUP
 
 
 
-Gantungan1
+Gantungan1 ra-bali.below1
 
 /da-bali.below 
 /ma-bali.below 
@@ -459,9 +458,10 @@ Gantungan1
 /ma-bali.below_sukuIlut-bali.below 
 
 
-Gantungan2
+Gantungan2 ra-bali.below2
 
 /ha-bali.below 
+
 /na-bali.below 
 /ca-bali.below 
 /caLaca-bali.below 
@@ -477,7 +477,7 @@ Gantungan2
 /caLaca-bali.below_suku-bali.below 
 /caLaca-bali.below_sukuIlut-bali.below 
 
-Gantungan3
+Gantungan3 ra-bali.below2
 /daMurdaAlpaprana-bali.below 
 /daMadu-bali.below 
 /daMurdaMahaprana-bali.below 
@@ -485,7 +485,7 @@ Gantungan3
 /daMurdaMahaprana-bali.below_suku-bali.below 
 /daMurdaMahaprana-bali.below_sukuIlut-bali.below 
 
-Gantungan4
+Gantungan4 ra-bali.below2
 
 /taMurdaMahaprana-bali.below 
 /taLatik-bali.below 
@@ -498,10 +498,9 @@ Gantungan4
 /taLatik-bali.below_sukuIlut-bali.below 
 
 
-Gantungan5
+Gantungan5 ra-bali.below3
 /ba-bali.below 
 /nga-bali.below 
-/la-bali.below_wa-bali.below2 
 /gaGora-bali.below 
 /naRambat-bali.below 
 
@@ -516,12 +515,12 @@ Gantungan6
 
 
 
-Gantungan7
+Gantungan7 ra-bali.below4
 /kaMahaprana-bali.below 
 
 
 
-Gantungan8
+Gantungan8 ra-bali.below4
 
 /nya-bali.below 
 
@@ -532,7 +531,13 @@ Gantungan8
 /nya-bali.below_sukuIlut-bali.below 
 
 
+/ra-bali.below1/ra-bali.below2/ra-bali.below3/ra-bali.below4 
 
+
+ᬺ/raRepaMark-bali.below1/raRepaMark-bali.below2/raRepaMark-bali.below3/raRepaMark-bali.below4  
+
+
+/nya-bali.below_suku-bali.below 
 
 
 
@@ -571,153 +576,6 @@ Gantungan8
 
 
 ",
-"
-/ra-bali.below1 
-/ra-bali.below2 
-/ra-bali.below3    
-
-/ra-bali.below 
-/ra-bali.below.ss01 
-
-
-/ra-bali.belowCenik4/ra-bali.belowGempelan 
-",
-"ᬉᬊᬑᬒ/wa-bali.below2 
-
-
-/ya-bali.post/sa-bali.post/saSapa-bali.post/pa-bali.post/paKapal-bali.post/jaJera-bali.post  /ra-bali.below/ra-bali.below2",
-"/nya_ha-bali.below 
-/nya_na-bali.below 
-/nya_naRambat-bali.below 
-/nya_ca-bali.below 
-/nya_caLaca-bali.below 
-/nya_ra-bali.below 
-/nya_ka-bali.below 
-/nya_kaMahaprana-bali.below 
-/nya_da-bali.below 
-/nya_daMadu-bali.below 
-/nya_daMurdaAlpaprana-bali.below 
-/nya_daMurdaMahaprana-bali.below 
-/nya_ta-bali.below 
-/nya_taMurdaMahaprana-bali.below 
-/nya_taLatik-bali.below 
-/nya_taTawa-bali.below 
-/nya_saSaga-bali.below 
-/nya_wa-bali.below 
-/nya_la-bali.below 
-/nya_ma-bali.below 
-/nya_ga-bali.below 
-/nya_gaGora-bali.below 
-/nya_ba-bali.below 
-/nya_baKembang-bali.below 
-/nya_nga-bali.below 
-/nya_ja-bali.below 
-/nya_nya-bali.below/nya_la-bali.below2/nya_ba-bali.below2",
-"
-
-/saSapa-bali.gempelan_guwung-bali/saSapa-bali.gempelan_guwung-raRepaMark-bali 
-
-/pa-bali.post_guwung-ra/pa-bali.post_guwung-raRepaMark-bali 
-
-/paKapal-bali.post_guwung-ra/paKapal-bali.post_guwung-raRepaMark-bali 
-
-/baKembang-bali_guwung-ra/baKembang_guwungRepaMark-bali 
-
-/ha-bali_guwung-ra/ha_guwung-raRepaMark-bali 
-
-/na-bali_guwung-ra/na_guwung-raRepaMark-bali 
-
-/naRambat-bali_guwung-ra/naRambat_guwung-raRepaMark-bali 
-
-/ca-bali_guwung-ra/ca_guwung-raRepaMark-bali 
-
-/caLaca_guwung-bali/caLaca_guwungRepaMark-bali 
-
-/ka-bali_guwung-ra/ka_guwung-raRepaMark-bali 
-
-/da-bali_guwung-ra/da_guwung-raRepaMark-bali 
-
-/daMadu-bali_guwung-ra/daMadu_guwung-raRepaMark-bali 
-
-/daMurdaAlpaprana-bali_guwung-ra/daMurdaAlpaprana_guwung-raRepaMark-bali 
-
-/daMurdaMahaprana-bali_guwung-ra/daMurdaMahaprana_guwung-raRepaMark-bali 
-
-/ta-bali_guwung-ra/ta_guwung-raRepaMark-bali 
-
-/taMurdaMahaprana-bali_guwung-ra/taMurdaMahaprana_guwung-raRepaMark-bali 
-
-/taLatik-bali_guwung-ra/taLatik_guwung-raRepaMark-bali 
-
-/taTawa-bali_guwung-ra/taTawa_guwung-raRepaMark-bali 
-
-/sa-bali_guwung-ra/sa_guwung-raRepaMark-bali 
-
-/saSapa-bali_guwung-ra/saSapa_guwung-raRepaMark-bali 
-
-/wa-bali_guwung-ra/wa_guwung-raRepaMark-bali 
-
-/la-bali_guwung-ra/la_guwung-raRepaMark-bali 
-
-/ma-bali_guwung-ra/ma_guwung-raRepaMark-bali 
-
-/ga-bali_guwung-ra/ga_guwung-raRepaMark-bali 
-
-/ba-bali_guwung-ra/ba_guwung-raRepaMark-bali 
-
-/nga-bali_guwung-ra/nga_guwung-raRepaMark-bali 
-
-/pa-bali_guwung-ra/pa_guwung-raRepaMark-bali 
-
-/ja-bali_guwung-ra/ja_guwung-raRepaMark-bali 
-
-/ya-bali_guwung-ra/ya_guwung-raRepaMark-bali 
-
-/nya-bali_guwung-ra/nya_guwung-raRepaMark-bali 
-
-/kaMahaprana-bali_guwung-ra/kaMahaprana_guwung-raRepaMark-bali 
-
-/jaJera-bali_guwung-ra/jaJera_guwung-raRepaMark-bali 
-
-/gaGora-bali_guwung-ra/gaGora_guwung-raRepaMark-bali 
-",
-"ᬆ
-ᬈ
-ᬊᬌᬎᬒ/ha_tedung-bali/na_tedung-bali/naRambat_tedung-bali/ca_tedung-bali/caLaca_tedung-bali/ra_tedung-bali/ka_tedung-bali/da_tedung-bali/daMadu_tedung-bali/ta_tedung-bali/taMurdaMahaprana_tedung-bali/taLatik_tedung-bali/taTawa_tedung-bali/sa_tedung-bali/saSapa_tedung-bali/saSaga_tedung-bali/wa_tedung-bali/la_tedung-bali/ma_tedung-bali/ga_tedung-bali/gaGora_tedung-bali/ba_tedung-bali/baKembang_tedung-bali/nga_tedung-bali/pa_tedung-bali/jaJera_tedung-bali/ja_tedung-bali/ya_tedung-bali/nya_tedung-bali/nya_suku-bali/nya_sukuIlut-bali",
-"/ha-bali_guwung-ra 
-/na-bali_guwung-ra 
-/naRambat-bali_guwung-ra 
-/ca-bali_guwung-ra 
-/ka-bali_guwung-ra 
-/kaMahaprana-bali_guwung-ra 
-/da-bali_guwung-ra 
-/daMadu-bali_guwung-ra 
-/daMurdaAlpaprana-bali_guwung-ra 
-/daMurdaMahaprana-bali_guwung-ra 
-
-/ta-bali_guwung-ra 
-/taMurdaMahaprana-bali_guwung-ra 
-/taLatik-bali_guwung-ra 
-/taTawa-bali_guwung-ra 
-/sa-bali_guwung-ra 
-/saSapa-bali_guwung-ra 
-/wa-bali_guwung-ra 
-/la-bali_guwung-ra 
-/ma-bali_guwung-ra 
-/ga-bali_guwung-ra 
-
-/gaGora-bali_guwung-ra 
-/ba-bali_guwung-ra 
-/baKembang-bali_guwung-ra 
-/nga-bali_guwung-ra 
-/pa-bali_guwung-ra 
-/ja-bali_guwung-ra 
-/jaJera-bali_guwung-ra 
-
-/ya-bali_guwung-ra 
-/nya-bali_guwung-ra 
-",
-"/saSapa-bali_guwung-ra",
 "/ha-bali.below_ya-bali.post2 
 /naRambat-bali.below_ya-bali.post2 
 /ca-bali.below_ya-bali.post2 
@@ -761,18 +619,98 @@ Gantungan8
 "/ba-bali.below_suku-bali.below",
 "/suku-bali.below",
 "/suku-bali.alt",
-"/sukuIlut-bali.below",
-"/ra-bali.below2",
-"ᬺ/raRepaMark-bali.below01/raRepaMark-bali.below03/raRepaMark-bali.below04/raRepaMark-bali.below05 
-
-
-
-
-/raRepaMark-bali.belowGempelan/raRepaMark-bali.ss01",
-"/ra-bali.below1/ra-bali.below2/ra-bali.below3 
-/raRepaMark-bali.below1/raRepaMark-bali.below2/raRepaMark-bali.below3 
-",
 "/wa-bali.below/taTawa-bali.below/wa-bali.below2/taTawa-bali.below2/la-bali.below/la-bali.below2/ba-bali.below/ba-bali.below2",
-"/wa-bali.below2"
+"/wa-bali.below2",
+"ᬅᬆᬇᬈᬉᬊᬋᬌ
+
+ᬍᬎᬏᬐᬑᬒᬳᬦᬡ
+
+ᬘᬙᬭᬓᬔᬤᬥᬟᬠᬢᬞ
+ᬝᬣᬲᬱᬰᬯᬮᬫᬕᬖᬩᬪᬗᬧᬨᬚᬛᬬᬜ
+
+/ha_tedung-bali/na_tedung-bali/naRambat_tedung-bali/ca_tedung-bali/caLaca_tedung-bali/ra_tedung-bali/ka_tedung-bali/da_tedung-bali/daMadu_tedung-bali/ta_tedung-bali/taMurdaMahaprana_tedung-bali/taLatik_tedung-bali/taTawa_tedung-bali/sa_tedung-bali/saSapa_tedung-bali/saSaga_tedung-bali/wa_tedung-bali/la_tedung-bali/ma_tedung-bali/ga_tedung-bali/gaGora_tedung-bali/ba_tedung-bali/baKembang_tedung-bali/nga_tedung-bali/pa_tedung-bali/jaJera_tedung-bali/ya_tedung-bali/nya_tedung-bali/ja_tedung-bali/taTawa-bali.below2 
+
+/la-bali.below2/ba-bali.below2/jaJera-bali.ccmp0 
+
+᭐᭑᭒᭓᭔᭕᭖᭗᭘᭙
+
+᭚᭛᭜᭝᭞᭟᭠
+
+᭤᭥᭪᭧᭦᭣᭢᭨᭩᭡
+
+/nya_suku-bali/nya_sukuIlut-bali/caLaca-bali.below_suku-bali.below/daMurdaMahaprana-bali.below_suku-bali.below/taMurdaMahaprana-bali.below_suku-bali.below/taLatik-bali.below_suku-bali.below/la-bali.below_suku-bali.below/ma-bali.below_suku-bali.below/ba-bali.below_suku-bali.below/nya-bali.below_suku-bali.below 
+
+/caLaca-bali.below_sukuIlut-bali.below/daMurdaMahaprana-bali.below_sukuIlut-bali.below/taMurdaMahaprana-bali.below_sukuIlut-bali.below/taLatik-bali.below_sukuIlut-bali.below/la-bali.below_sukuIlut-bali.below/ma-bali.below_sukuIlut-bali.below 
+
+/ba-bali.below_sukuIlut-bali.below/nya-bali.below_sukuIlut-bali.below/la-bali.below_wa-bali.below2/ba-bali.below_wa-bali.below2 
+
+/ya-bali.post/ya-bali.post.short/ya-bali.post2/ya-bali.post2.short/ha-bali.below_ya-bali.post2/naRambat-bali.below_ya-bali.post2/ca-bali.below_ya-bali.post2/caLaca-bali.below_ya-bali.post2/ka-bali.below_ya-bali.post2/da-bali.below_ya-bali.post2 
+
+/daMadu-bali.below_ya-bali.post2/daMurdaAlpaprana-bali.below_ya-bali.post2/ta-bali.below_ya-bali.post2/saSaga-bali.below_ya-bali.post2/la-bali.below_ya-bali.post2/ma-bali.below_ya-bali.post2/ga-bali.below_ya-bali.post2/gaGora-bali.below_ya-bali.post2/ba-bali.below_ya-bali.post2/baKembang-bali.below_ya-bali.post2 
+
+/nga-bali.below_ya-bali.post2/ja-bali.below_ya-bali.post2/nya-bali.below_ya-bali.post2/ha-bali.below_ya-bali.post2.short/naRambat-bali.below_ya-bali.post2.short/ca-bali.below_ya-bali.post2.short/caLaca-bali.below_ya-bali.post2.short/ka-bali.below_ya-bali.post2.short/da-bali.below_ya-bali.post2.short/daMadu-bali.below_ya-bali.post2.short 
+
+/daMurdaAlpaprana-bali.below_ya-bali.post2.short/ta-bali.below_ya-bali.post2.short/saSaga-bali.below_ya-bali.post2.short/la-bali.below_ya-bali.post2.short/ma-bali.below_ya-bali.post2.short/ga-bali.below_ya-bali.post2.short/gaGora-bali.below_ya-bali.post2.short/ba-bali.below_ya-bali.post2.short/baKembang-bali.below_ya-bali.post2.short/nga-bali.below_ya-bali.post2.short 
+
+/ja-bali.below_ya-bali.post2.short/nya-bali.below_ya-bali.post2.short  
+
+/ra_ya-bali.post/ra_ya_tedung-bali.post/ra_ya_suku-bali.post/ra_ya_sukuIlut-bali.post/ra_ya-bali.post2/ra_ya_suku-bali.post2/ra_ya_sukuIlut-bali.post2 
+
+/saSapa-bali.gempelan_guwung-bali/saSapa-bali.gempelan_guwung-raRepaMark-bali/pa-bali.post_guwung-ra/paKapal-bali.post_guwung-ra/pa-bali.post_guwung-raRepaMark-bali/paKapal-bali.post_guwung-raRepaMark-bali/ha-bali_guwung-ra/ha_guwung-raRepaMark-bali/na-bali_guwung-ra/na_guwung-raRepaMark-bali/naRambat-bali_guwung-ra/naRambat_guwung-raRepaMark-bali/ca-bali_guwung-ra 
+
+/ca_guwung-raRepaMark-bali/caLaca_guwung-bali/caLaca_guwungRepaMark-bali/ka-bali_guwung-ra/ka_guwung-raRepaMark-bali/kaMahaprana-bali_guwung-ra/kaMahaprana_guwung-raRepaMark-bali/da-bali_guwung-ra/da_guwung-raRepaMark-bali/daMadu-bali_guwung-ra/daMadu_guwung-raRepaMark-bali 
+
+/daMurdaAlpaprana-bali_guwung-ra/daMurdaAlpaprana_guwung-raRepaMark-bali/daMurdaMahaprana-bali_guwung-ra/daMurdaMahaprana_guwung-raRepaMark-bali/ta-bali_guwung-ra/ta_guwung-raRepaMark-bali/taMurdaMahaprana-bali_guwung-ra/taMurdaMahaprana_guwung-raRepaMark-bali/taLatik-bali_guwung-ra/taLatik_guwung-raRepaMark-bali/taTawa-bali_guwung-ra/taTawa_guwung-raRepaMark-bali 
+
+/sa-bali_guwung-ra/sa_guwung-raRepaMark-bali/saSapa-bali_guwung-ra/saSapa_guwung-raRepaMark-bali/wa-bali_guwung-ra/wa_guwung-raRepaMark-bali/la-bali_guwung-ra/la_guwung-raRepaMark-bali/ma-bali_guwung-ra/ma_guwung-raRepaMark-bali/ga-bali_guwung-ra/ga_guwung-raRepaMark-bali 
+
+/gaGora-bali_guwung-ra/gaGora_guwung-raRepaMark-bali/ba-bali_guwung-ra/ba_guwung-raRepaMark-bali/baKembang-bali_guwung-ra/baKembang_guwungRepaMark-bali/nga-bali_guwung-ra/nga_guwung-raRepaMark-bali/pa-bali_guwung-ra/pa_guwung-raRepaMark-bali/ja-bali_guwung-ra 
+
+/ja_guwung-raRepaMark-bali/jaJera-bali_guwung-ra/jaJera_guwung-raRepaMark-bali/ya-bali_guwung-ra/ya_guwung-raRepaMark-bali/nya-bali_guwung-ra/nya_guwung-raRepaMark-bali 
+
+
+/ra-bali.below01/ra-bali.below03/ra-bali.below04/ra-bali.below05/ra-bali.below1/ra-bali.below3/ra-bali.belowCenik4/ra-bali.belowGempelan 
+
+/nya_la-bali.below2/nya_ba-bali.below2 
+
+
+
+/ya-bali.post.short/ya-bali.post2  /jaJera-bali.post 
+
+
+
+
+
+
+
+/ba-bali.below_sukuIlut-bali.below/ba-bali.below_wa-bali.below2/daMurdaMahaprana-bali.below_sukuIlut-bali.below/taMurdaMahaprana-bali.below_sukuIlut-bali.below/taLatik-bali.below_sukuIlut-bali.below/la-bali.below_sukuIlut-bali.below/ma-bali.below_sukuIlut-bali.below/nya-bali.below_sukuIlut-bali.below/la-bali.below_wa-bali.below2/caLaca-bali.below_suku-bali.below/daMurdaMahaprana-bali.below_suku-bali.below/taMurdaMahaprana-bali.below_suku-bali.below/taLatik-bali.below_suku-bali.below/ma-bali.below_suku-bali.below/ba-bali.below_suku-bali.below/nya-bali.below_suku-bali.below/caLaca-bali.below_sukuIlut-bali.below/la-bali.below_wa-bali.below2",
+"/ha-bali.below/na-bali.below/naRambat-bali.below/ca-bali.below/caLaca-bali.below/ra-bali.below/ra-bali.below2/ka-bali.below/kaMahaprana-bali.below/da-bali.below/daMadu-bali.below 
+
+/daMurdaAlpaprana-bali.below/daMurdaMahaprana-bali.below/ta-bali.below/taMurdaMahaprana-bali.below/taLatik-bali.below/taTawa-bali.below/saSaga-bali.below/wa-bali.below/wa-bali.below2/la-bali.below/ma-bali.below/ga-bali.below 
+
+
+/gaGora-bali.below/ba-bali.below/baKembang-bali.below/nga-bali.below/ja-bali.below/nya-bali.below 
+
+
+ᬶ/ulu_uluRicem-bali/ulu_uluCandra-bali/ulu_cecek-bali/ulu_surang-bali ᬷ/uluSari_uluRicem-bali/uluSari_uluCandra-bali/uluSari_cecek-bali/uluSari_surang-bali ᬀᬁᭂ/pepet_cecek-bali/pepet_surang-bali ᬂᬃ᬴/rerekan_cecek-bali/rerekan_surang-bali/rerekan_ulu_cecek-bali/rerekan_ulu_surang-bali/rerekan_uluSari_cecek-bali/rerekan_uluSari_surang-bali/rerekan_pepet_cecek-bali/rerekan_pepet_surang-bali ᬸ/suku-bali.below ᬹ/sukuIlut-bali.below ᬺᬼ
+
+ᭃ᭬᭫᭭᭮᭯᭰᭱᭲᭳/ulu_uluRicem-bali.001/ulu_uluCandra-bali.001/ulu_cecek-bali.001/ulu_surang-bali.001/uluSari_uluRicem-bali.001/uluSari_uluCandra-bali.001/uluSari_cecek-bali.001/uluSari_surang-bali.001/pepet_cecek-bali.001/pepet_surang-bali.001/rerekan_ulu_cecek-bali.001/rerekan_ulu_surang-bali.001/rerekan_uluSari_cecek-bali.001/rerekan_uluSari_surang-bali.001/rerekan_pepet_cecek-bali.001/rerekan_pepet_surang-bali.001/rerekan_cecek-bali.001/rerekan_surang-bali.001/suku-bali.alt/sukuIlut-bali.alt/ulu-bali.001/uluSari-bali.001/uluRicem-bali.001/uluCandra-bali.001/pepet-bali.001/cecek-bali.001/surang-bali.001/rerekan-bali.001 
+
+/nya_ha-bali.below/nya_na-bali.below/nya_naRambat-bali.below/nya_ca-bali.below/nya_caLaca-bali.below/nya_ra-bali.below/nya_ka-bali.below/nya_kaMahaprana-bali.below/nya_da-bali.below/nya_daMadu-bali.below/nya_daMurdaAlpaprana-bali.below/nya_daMurdaMahaprana-bali.below/nya_ta-bali.below/nya_taMurdaMahaprana-bali.below/nya_taLatik-bali.below/nya_taTawa-bali.below/nya_saSaga-bali.below/nya_wa-bali.below/nya_la-bali.below/nya_ma-bali.below/nya_ga-bali.below/nya_gaGora-bali.below/nya_ba-bali.below/nya_baKembang-bali.below/nya_nga-bali.below/nya_ja-bali.below/nya_nya-bali.below 
+
+/raRepaMark-bali.below01/raRepaMark-bali.below03/raRepaMark-bali.below04/raRepaMark-bali.below05/raRepaMark-bali.below1/raRepaMark-bali.below2/raRepaMark-bali.below3/raRepaMark-bali.belowGempelan/ra-bali.below.ss01/raRepaMark-bali.ss01 
+
+
+᭄/sa-bali.post/saSapa-bali.post/pa-bali.post/paKapal-bali.post/jaJera-bali.post ᬄᬵ
+
+
+ᬻᬽᬾᬿᭀᭁ
+
+
+
+",
+"ᬽ",
+"/taMurdaMahaprana-bali.below/taLatik-bali.below",
+"/nya-bali.below"
 );
 }

@@ -28,4 +28,5 @@ ref = "cecek-bali";
 width = 1795;
 }
 );
+subCategory = Nonspacing;
 }

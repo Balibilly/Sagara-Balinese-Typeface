@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "nya_na-bali.below";
 layers = (
 {
@@ -39,4 +40,5 @@ nodes = (
 width = 1663;
 }
 );
+subCategory = "";
 }

@@ -27,4 +27,5 @@ ref = "gaGora-bali";
 width = 1123;
 }
 );
+subCategory = Nonspacing;
 }

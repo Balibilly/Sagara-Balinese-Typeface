@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "okara-bali";
 layers = (
 {
@@ -21,5 +22,6 @@ ref = "three-bali";
 width = 1126;
 }
 );
+subCategory = "";
 unicode = 6929;
 }

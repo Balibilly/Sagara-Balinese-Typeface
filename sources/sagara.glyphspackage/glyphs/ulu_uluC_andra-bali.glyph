@@ -22,4 +22,5 @@ ref = _ulucandra;
 width = 1188;
 }
 );
+subCategory = Nonspacing;
 }

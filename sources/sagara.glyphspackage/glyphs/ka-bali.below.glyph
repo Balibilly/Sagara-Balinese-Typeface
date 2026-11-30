@@ -27,4 +27,5 @@ ref = "na-bali";
 width = 925;
 }
 );
+subCategory = Nonspacing;
 }

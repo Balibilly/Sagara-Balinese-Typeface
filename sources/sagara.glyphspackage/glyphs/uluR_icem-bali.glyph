@@ -20,5 +20,6 @@ ref = "dot-ulu-rincem";
 width = 681;
 }
 );
+subCategory = Nonspacing;
 unicode = 6912;
 }

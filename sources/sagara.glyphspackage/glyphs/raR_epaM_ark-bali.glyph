@@ -31,5 +31,6 @@ ref = "ra-bali.below";
 width = 932;
 }
 );
+subCategory = Nonspacing;
 unicode = 6970;
 }

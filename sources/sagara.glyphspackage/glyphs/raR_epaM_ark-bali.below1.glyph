@@ -24,7 +24,7 @@ ref = "ra-bali.below1";
 },
 {
 alignment = -1;
-pos = (157,-843);
+pos = (157,-1072);
 ref = cecek_tengah;
 scale = (0.8825,0.9139);
 }
@@ -32,4 +32,5 @@ scale = (0.8825,0.9139);
 width = 1091;
 }
 );
+subCategory = Nonspacing;
 }

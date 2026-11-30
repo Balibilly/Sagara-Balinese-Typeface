@@ -73,4 +73,5 @@ ref = "depan-2";
 width = 919;
 }
 );
+subCategory = Nonspacing;
 }

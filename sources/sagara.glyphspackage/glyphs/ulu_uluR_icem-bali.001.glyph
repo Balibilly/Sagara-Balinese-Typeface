@@ -22,4 +22,5 @@ ref = "uluRicem-bali";
 width = 1201;
 }
 );
+subCategory = Nonspacing;
 }

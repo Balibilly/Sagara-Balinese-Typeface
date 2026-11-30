@@ -48,5 +48,6 @@ nodes = (
 width = 903;
 }
 );
+subCategory = Nonspacing;
 unicode = 6978;
 }

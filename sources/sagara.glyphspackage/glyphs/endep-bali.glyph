@@ -18,5 +18,6 @@ ref = "tegeh-bali";
 width = 430;
 }
 );
+subCategory = Nonspacing;
 unicode = 7020;
 }

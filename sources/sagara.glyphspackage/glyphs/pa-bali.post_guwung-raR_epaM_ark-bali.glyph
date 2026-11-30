@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "pa-bali.post_guwung-raRepaMark-bali";
 layers = (
 {
@@ -17,4 +18,5 @@ ref = "raRepaMark-bali.belowGempelan";
 width = 632;
 }
 );
+subCategory = "";
 }

@@ -1,4 +1,5 @@
 {
+category = Letter;
 color = 0;
 glyphname = "ra-bali";
 layers = (
@@ -61,5 +62,6 @@ nodes = (
 width = 731;
 }
 );
+subCategory = "";
 unicode = 6957;
 }

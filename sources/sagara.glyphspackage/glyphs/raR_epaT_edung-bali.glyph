@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "raRepaTedung-bali";
 layers = (
 {
@@ -26,5 +27,6 @@ ref = "tedung-bali";
 width = 1382;
 }
 );
+subCategory = "";
 unicode = 6924;
 }

@@ -43,4 +43,5 @@ ref = belakang;
 width = 682;
 }
 );
+subCategory = Nonspacing;
 }

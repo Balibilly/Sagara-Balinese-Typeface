@@ -28,4 +28,5 @@ scale = (1,0.8571);
 width = 1681;
 }
 );
+subCategory = Nonspacing;
 }

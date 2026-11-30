@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "ya-bali";
 layers = (
 {
@@ -223,5 +224,6 @@ ref = "pa-bali";
 width = 1066;
 }
 );
+subCategory = "";
 unicode = 6956;
 }

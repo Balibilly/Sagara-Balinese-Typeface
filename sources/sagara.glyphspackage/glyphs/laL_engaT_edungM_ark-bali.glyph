@@ -4,14 +4,6 @@ layers = (
 {
 anchors = (
 {
-name = _bottom;
-pos = (900,0);
-},
-{
-name = _top;
-pos = (671,630);
-},
-{
 name = bottom;
 pos = (900,-620);
 }
@@ -34,5 +26,6 @@ ref = "tedung-bali";
 width = 1472;
 }
 );
+subCategory = Nonspacing;
 unicode = 6973;
 }

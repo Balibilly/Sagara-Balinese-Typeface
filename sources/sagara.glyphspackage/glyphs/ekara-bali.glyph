@@ -1,4 +1,5 @@
 {
+category = Letter;
 color = 0;
 glyphname = "ekara-bali";
 layers = (
@@ -45,5 +46,6 @@ nodes = (
 width = 790;
 }
 );
+subCategory = "";
 unicode = 6927;
 }

@@ -27,4 +27,5 @@ ref = "naRambat-bali";
 width = 1129;
 }
 );
+subCategory = Nonspacing;
 }

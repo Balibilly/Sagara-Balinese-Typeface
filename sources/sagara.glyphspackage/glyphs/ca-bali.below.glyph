@@ -62,4 +62,5 @@ ref = "wa-belakang";
 width = 917;
 }
 );
+subCategory = Nonspacing;
 }

@@ -17,5 +17,6 @@ ref = "tedung-bali";
 width = 1185;
 }
 );
+subCategory = Nonspacing;
 unicode = 6977;
 }

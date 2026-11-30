@@ -32,4 +32,5 @@ ref = "ra-bali.below05";
 width = 1290;
 }
 );
+subCategory = Nonspacing;
 }

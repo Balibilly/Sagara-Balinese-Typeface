@@ -22,4 +22,5 @@ ref = "surang-bali";
 width = 1391;
 }
 );
+subCategory = Nonspacing;
 }

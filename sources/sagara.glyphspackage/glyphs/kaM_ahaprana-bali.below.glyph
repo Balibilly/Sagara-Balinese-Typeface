@@ -22,9 +22,15 @@ shapes = (
 alignment = -1;
 pos = (-6,-603);
 ref = "kaMahaprana-bali";
+},
+{
+alignment = -1;
+pos = (-139,-303);
+ref = "ra-bali.below3";
 }
 );
 width = 1300;
 }
 );
+subCategory = Nonspacing;
 }

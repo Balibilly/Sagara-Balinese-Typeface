@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "pa_tedung-bali";
 layers = (
 {
@@ -60,4 +61,5 @@ ref = "depan-1";
 width = 1182;
 }
 );
+subCategory = "";
 }

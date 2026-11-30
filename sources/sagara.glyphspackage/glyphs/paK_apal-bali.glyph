@@ -1,4 +1,5 @@
 {
+category = Letter;
 color = 0;
 glyphname = "paKapal-bali";
 layers = (
@@ -22,5 +23,6 @@ ref = "eight-bali";
 width = 843;
 }
 );
+subCategory = "";
 unicode = 6952;
 }

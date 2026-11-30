@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "saSaga_tedung-bali";
 layers = (
 {
@@ -79,4 +80,5 @@ ref = "nya-belakang";
 width = 1476;
 }
 );
+subCategory = "";
 }

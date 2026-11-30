@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "nya_ca-bali.below";
 layers = (
 {
@@ -31,4 +32,5 @@ ref = "ca-bali.below";
 width = 1663;
 }
 );
+subCategory = "";
 }

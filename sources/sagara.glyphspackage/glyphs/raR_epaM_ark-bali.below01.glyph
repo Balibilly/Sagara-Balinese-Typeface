@@ -30,4 +30,5 @@ ref = cecek_tengah;
 width = 924;
 }
 );
+subCategory = Nonspacing;
 }

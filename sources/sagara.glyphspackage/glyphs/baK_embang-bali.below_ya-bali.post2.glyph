@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "baKembang-bali.below_ya-bali.post2";
 layers = (
 {
@@ -24,4 +25,5 @@ ref = "baKembang-bali.below";
 width = 1220;
 }
 );
+subCategory = "";
 }

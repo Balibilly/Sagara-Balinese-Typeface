@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "gaGora-bali";
 layers = (
 {
@@ -83,5 +84,6 @@ ref = "depan-2";
 width = 1123;
 }
 );
+subCategory = "";
 unicode = 6934;
 }

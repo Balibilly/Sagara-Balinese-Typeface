@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "jaJera_guwung-raRepaMark-bali";
 layers = (
 {
@@ -89,4 +90,5 @@ width = 1416;
 );
 metricLeft = "jaJera-bali";
 metricRight = "jaJera-bali";
+subCategory = "";
 }

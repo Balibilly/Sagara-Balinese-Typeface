@@ -119,6 +119,7 @@ nya-bali.below_ya-bali.post2
 ra-bali.below1
 ra-bali.below2
 ra-bali.below3
+ra-bali.below4
 two-bali
 five-bali
 ha-bali.below
@@ -127,6 +128,7 @@ naRambat-bali.below
 ca-bali.below
 caLaca-bali.below
 ra-bali.below
+raRepaTedungMark-bali
 ka-bali.below
 kaMahaprana-bali.below
 daMadu-bali.below
@@ -146,6 +148,10 @@ sukuIlut-bali
 raRepaMark-bali
 ra-bali.belowGempelan
 raRepaMark-bali.belowGempelan
+raRepaMark-bali.below1
+raRepaMark-bali.below2
+raRepaMark-bali.below3
+raRepaMark-bali.below4
 adegadeg-bali
 ra_ya-bali.post
 ra_ya_tedung-bali.post
@@ -161,7 +167,8 @@ nya-bali.below
 ra_ya_suku-bali.post
 ra_ya_sukuIlut-bali.post
 ra-bali.belowGempelan
-wa-bali.below2";
+wa-bali.below2
+";
 name = TundunAksara;
 },
 {
@@ -495,6 +502,7 @@ code = "feature ss01;
 feature blwf;
 feature pstf;
 feature blws;
+feature calt;
 ";
 tag = aalt;
 },
@@ -513,7 +521,6 @@ code = "lookup ccmp_bali_1 {
 	sub rerekan-bali.001 ulu-bali.001 cecek-bali.001 by rerekan_ulu_cecek-bali.001;
 	sub rerekan-bali ulu-bali surang-bali by rerekan_ulu_surang-bali;
 	sub rerekan-bali.001 ulu-bali.001 surang-bali.001 by rerekan_ulu_surang-bali.001;
-	sub nya-bali suku-bali by nya_suku-bali;
 	sub nya-bali sukuIlut-bali by nya_sukuIlut-bali;
 	sub pepet-bali cecek-bali by pepet_cecek-bali;
 	sub pepet-bali.001 cecek-bali.001 by pepet_cecek-bali.001;
@@ -548,7 +555,8 @@ lookup ccmp_bali_2 {
 
 script bali;
 lookup ccmp_bali_1;
-lookup ccmp_bali_2;";
+lookup ccmp_bali_2;
+";
 tag = ccmp;
 },
 {
@@ -632,27 +640,22 @@ sub sa-bali.post by suku-bali pa-bali.post;
 
 lookup blwf_bali_02 {
 	sub [@Gantungan] wa-bali.below' by wa-bali.below2;
-	sub [@Gantungan] suku-bali' by suku-bali.below;
-	sub @Gantungan sukuIlut-bali' by sukuIlut-bali.below;
+	sub @Gantungan suku-bali' by suku-bali.alt;
+	sub [@Gantungan] sukuIlut-bali' by sukuIlut-bali.below;
 
 } blwf_bali_02;
 
 lookup gantungan {
-sub @Gantungan ra-bali.below' by ra-bali.below2;
-sub @Gantungan raRepaMark-bali' by raRepaMark-bali.below2;
-sub @Gantungan taTawa-bali.below' by taTawa-bali.below2;
+	sub [@Gantungan] ra-bali.below' by ra-bali.below2;
+	sub [@Gantungan] raRepaMark-bali' by raRepaMark-bali.below2;
+	sub [@Gantungan] taTawa-bali.below' by taTawa-bali.below2;
 } gantungan;
 
-lookup belowFix {
-sub la-bali.below' [suku-bali.below sukuIlut-bali.below ra-bali.below2 raRepaMark-bali.below2 wa-bali.below2 taTawa-bali.below2] by la-bali.below2;
-sub ba-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by ba-bali.below2;
-sub nya_la-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by la-bali.below2;
-} belowFix;
-lookup belowFix;
 
 lookup naniya {
-sub adegadeg-bali ya-bali by ya-bali.post;
-} naniya;";
+	sub adegadeg-bali ya-bali by ya-bali.post;
+} naniya;
+";
 tag = blwf;
 },
 {
@@ -664,8 +667,31 @@ code = "script bali;
 	sub adegadeg-bali paKapal-bali by paKapal-bali.post;
 	sub adegadeg-bali jaJera-bali by jaJera-bali.post;
 
+	sub @Gantungan ya-bali.post' by ya-bali.post2;
 
-sub ";
+lookup naniyaSuku {
+	sub ya-bali.post' suku-bali by ya-bali.post.short;
+	sub ya-bali.post' sukuIlut-bali by ya-bali.post.short;
+	sub ya-bali.post2' suku-bali by ya-bali.post2.short;
+	sub ya-bali.post2' sukuIlut-bali by ya-bali.post2.short;
+	sub [ya-bali.post.short ya-bali.post2.short] suku-bali' by suku-bali.alt;
+	sub [ya-bali.post.short ya-bali.post2.short] sukuIlut-bali' by sukuIlut-bali.alt;
+	sub ra-bali.below' ya-bali.post2' by ra_ya-bali.post;
+	sub ra-bali.below2' ya-bali.post2' by ra_ya-bali.post2;
+} naniyaSuku;
+
+lookup ra_ya_liga {
+	sub ra_ya-bali.post suku-bali by ra_ya_suku-bali.post;
+	sub ra_ya-bali.post tedung-bali by ra_ya_tedung-bali.post;
+	sub ra_ya-bali.post sukuIlut-bali by ra_ya_sukuIlut-bali.post;
+	sub ra_ya-bali.post2 suku-bali by ra_ya_suku-bali.post2;
+	sub ra_ya-bali.post2 sukuIlut-bali by ra_ya_sukuIlut-bali.post2;
+} ra_ya_liga;
+
+sub adegadeg-bali jaJera-bali by jaJera-bali.post;
+sub jaJera-bali.post suku-bali' by suku-bali.alt;
+sub jaJera-bali.post sukuIlut-bali' by sukuIlut-bali.alt;
+";
 tag = pstf;
 },
 {
@@ -718,11 +744,46 @@ lookup blwf_GantunganNya {
 	sub nya-bali nya-bali.below by nya_nya-bali.below;
 } blwf_GantunganNya;
 
+lookup belowFix {
+	sub la-bali.below' [suku-bali.below sukuIlut-bali.below ra-bali.below2 raRepaMark-bali.below2 wa-bali.below2 taTawa-bali.below2] by la-bali.below2;
+	sub ba-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by ba-bali.below2;
+	sub nya_la-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by la-bali.below2;
+	sub nya_ba-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by nya_ba-bali.below2;
+} belowFix;
 
-lookup Nya_la_Suku {
-	sub nya_la-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2] by nya_la-bali.below2 ;
-	sub nya_ba-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2] by nya_ba-bali.below2 ;
-} Nya_la_Suku ;";
+lookup Guwung_size {
+	sub ra-bali.below' [@Gantungan1] by ra-bali.below1;
+	sub ra-bali.below' [@Gantungan2 @Gantungan3 @Gantungan4] by ra-bali.below2;
+	sub ra-bali.below' [@Gantungan5] by ra-bali.below3;
+	sub ra-bali.below' [@Gantungan6 @Gantungan7] by ra-bali.below4;
+	sub raRepaMark-bali' [@Gantungan1] by raRepaMark-bali.below1;
+	sub raRepaMark-bali' [@Gantungan2 @Gantungan3 @Gantungan4] by raRepaMark-bali.below2;
+	sub raRepaMark-bali' [@Gantungan5] by raRepaMark-bali.below3;
+	sub raRepaMark-bali' [@Gantungan6 @Gantungan7] by raRepaMark-bali.below4;
+} Guwung_size;
+
+lookup LigaturGantunganSukuIlutCenik {
+	sub ba-bali.below sukuIlut-bali.below by ba-bali.below_sukuIlut-bali.below;
+	sub caLaca-bali.below sukuIlut-bali.below by caLaca-bali.below_sukuIlut-bali.below;
+	sub daMurdaMahaprana-bali.below sukuIlut-bali.below by daMurdaMahaprana-bali.below_sukuIlut-bali.below;
+	sub taMurdaMahaprana-bali.below sukuIlut-bali.below by taMurdaMahaprana-bali.below_sukuIlut-bali.below;
+	sub taLatik-bali.below sukuIlut-bali.below by taLatik-bali.below_sukuIlut-bali.below;
+	sub la-bali.below sukuIlut-bali.below by la-bali.below_sukuIlut-bali.below;
+	sub ma-bali.below sukuIlut-bali.below by ma-bali.below_sukuIlut-bali.below;
+	sub nya-bali.below sukuIlut-bali.below by nya-bali.below_sukuIlut-bali.below;
+	sub caLaca-bali.below suku-bali.below by caLaca-bali.below_suku-bali.below;
+	sub daMurdaMahaprana-bali.below suku-bali.below by daMurdaMahaprana-bali.below_suku-bali.below;
+	sub taMurdaMahaprana-bali.below suku-bali.below by taMurdaMahaprana-bali.below_suku-bali.below;
+	sub taLatik-bali.below suku-bali.below by taLatik-bali.below_suku-bali.below;
+	sub ma-bali.below suku-bali.below by ma-bali.below_suku-bali.below;
+	sub ba-bali.below suku-bali.below by ba-bali.below_suku-bali.below;
+	sub nya-bali.below suku-bali.below by nya-bali.below_suku-bali.below;
+	sub caLaca-bali.below sukuIlut-bali.below by caLaca-bali.below_sukuIlut-bali.below;
+	sub la-bali.below wa-bali.below2 by la-bali.below_wa-bali.below2;
+} LigaturGantunganSukuIlutCenik ;
+script bali;
+lookup LigaturGantunganSukuIlutCenik;
+";
 notes = "
 
 
@@ -887,35 +948,24 @@ lookup ligaturesNaniaGantungan {
 script bali;
 lookup ligaturesNaniaGantungan;
 
-lookup LigaturGantunganSukuIlutCenik {
-	sub ba-bali.below sukuIlut-bali.below by ba-bali.below_sukuIlut-bali.below ;
-	sub caLaca-bali.below sukuIlut-bali.below by caLaca-bali.below_sukuIlut-bali.below ;
-	sub daMurdaMahaprana-bali.below sukuIlut-bali.below by daMurdaMahaprana-bali.below_sukuIlut-bali.below ;
-	sub taMurdaMahaprana-bali.below sukuIlut-bali.below by taMurdaMahaprana-bali.below_sukuIlut-bali.below ;
-	sub taLatik-bali.below sukuIlut-bali.below by taLatik-bali.below_sukuIlut-bali.below ;
-	sub la-bali.below sukuIlut-bali.below by la-bali.below_sukuIlut-bali.below ;
-	sub ma-bali.below sukuIlut-bali.below by ma-bali.below_sukuIlut-bali.below ;
-	sub nya-bali.below sukuIlut-bali.below by nya-bali.below_sukuIlut-bali.below ;
-} LigaturGantunganSukuIlutCenik ;
-script bali;
-lookup LigaturGantunganSukuIlutCenik;
 
 lookup LigaturSukuKembungCenik {
-	sub ba-bali.below wa-bali.below2 by ba-bali.below_wa-bali.below2 ;
-	sub la-bali.below wa-bali.below2 by la-bali.below_wa-bali.below2 ;
+	sub ba-bali.below wa-bali.below2 by ba-bali.below_wa-bali.below2;
+	sub la-bali.below wa-bali.below2 by la-bali.below_wa-bali.below2;
 } LigaturSukuKembungCenik ;
 script bali;
 
 lookup LigaturSaSapa {
 	sub sa-bali.post by suku-bali pa-bali.post ;
 } LigaturSaSapa ;
-
 ";
 tag = rlig;
 },
 {
 code = "	sub @GuwungRa suku-bali.below' by suku-bali.alt;
-	sub @GuwungRa sukuIlut-bali.below' by sukuIlut-bali.alt;	
+	sub @GuwungRa sukuIlut-bali.below' by sukuIlut-bali.alt;
+	sub ra-bali.below2 suku-bali.below' by suku-bali.alt;
+	sub ra-bali.below2 sukuIlut-bali.below' by sukuIlut-bali.alt;	
 	sub paKapal-bali.post' ra-bali.below' by paKapal-bali.post_guwung-ra;
 	sub paKapal-bali.post' raRepaMark-bali' by paKapal-bali.post_guwung-raRepaMark-bali;
 	sub saSapa-bali.post' ra-bali.below' by saSapa-bali.gempelan_guwung-bali;
@@ -925,8 +975,17 @@ code = "	sub @GuwungRa suku-bali.below' by suku-bali.alt;
 
 	sub nya-bali suku-bali by nya_suku-bali;
 	sub nya-bali sukuIlut-bali by nya_sukuIlut-bali;
+	sub jaJera-bali suku-bali' by suku-bali.alt;
+	sub jaJera-bali sukuIlut-bali' by sukuIlut-bali.alt;
 ";
 tag = calt;
+},
+{
+code = "lookup Tundun-Aksara-Gantungan {
+
+} Tundun-Aksara-Gantungan;
+";
+tag = dist;
 }
 );
 fontMaster = (
@@ -938,7 +997,7 @@ pos = (100,617);
 },
 {
 angle = 90;
-pos = (1191,118);
+pos = (812,78);
 },
 {
 pos = (1169,-726);
@@ -1000,7 +1059,7 @@ pos = (1202,9);
 pos = (1204,70);
 },
 {
-pos = (1185,-882);
+pos = (1200,-1161);
 }
 );
 id = m01;

@@ -24,5 +24,6 @@ ref = "cecek-ulusari";
 width = 681;
 }
 );
+subCategory = Nonspacing;
 unicode = 6967;
 }

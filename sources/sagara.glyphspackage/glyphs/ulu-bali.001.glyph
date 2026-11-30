@@ -40,4 +40,5 @@ nodes = (
 width = 681;
 }
 );
+subCategory = Nonspacing;
 }

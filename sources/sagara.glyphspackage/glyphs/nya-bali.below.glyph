@@ -27,4 +27,5 @@ ref = "nya-bali";
 width = 1663;
 }
 );
+subCategory = Nonspacing;
 }

@@ -1,0 +1,56 @@
+{
+category = Letter;
+glyphname = "ra_ya_sukuIlut-bali.post2";
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (992,0);
+},
+{
+name = bottom;
+pos = (1148,-315);
+}
+);
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (204,0);
+ref = belakang;
+},
+{
+closed = 1;
+nodes = (
+(1200,-687,l),
+(1232,-687,l),
+(1232,32,l),
+(1200,32,l)
+);
+},
+{
+alignment = -1;
+pos = (0,-457);
+ref = "ra-ya-depan";
+},
+{
+pos = (1055,-482);
+ref = "sukuIlut-bali.alt";
+scale = (0.8661,0.8933);
+},
+{
+closed = 1;
+nodes = (
+(1092,-527,l),
+(1124,-527,l),
+(1124,192,l),
+(1092,192,l)
+);
+}
+);
+width = 1510;
+}
+);
+subCategory = "";
+}

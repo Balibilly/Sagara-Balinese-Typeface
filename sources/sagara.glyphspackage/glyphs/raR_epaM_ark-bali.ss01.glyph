@@ -31,4 +31,5 @@ ref = "ra-bali.below.ss01";
 width = 932;
 }
 );
+subCategory = Nonspacing;
 }

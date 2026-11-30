@@ -5,7 +5,7 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (810,0);
+pos = (811,0);
 },
 {
 name = bottom;
@@ -69,4 +69,5 @@ nodes = (
 width = 909;
 }
 );
+subCategory = Nonspacing;
 }

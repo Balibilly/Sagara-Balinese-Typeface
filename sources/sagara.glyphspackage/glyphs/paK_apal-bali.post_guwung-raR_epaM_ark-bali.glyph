@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "paKapal-bali.post_guwung-raRepaMark-bali";
 layers = (
 {
@@ -26,4 +27,5 @@ nodes = (
 width = 843;
 }
 );
+subCategory = "";
 }

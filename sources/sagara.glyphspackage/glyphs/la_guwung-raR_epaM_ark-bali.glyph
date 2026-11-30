@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "la_guwung-raRepaMark-bali";
 layers = (
 {
@@ -19,4 +20,5 @@ width = 1159;
 );
 metricLeft = "la-bali";
 metricRight = "la-bali";
+subCategory = "";
 }

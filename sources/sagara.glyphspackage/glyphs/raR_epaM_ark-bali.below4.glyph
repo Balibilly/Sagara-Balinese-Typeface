@@ -1,0 +1,35 @@
+{
+glyphname = "raRepaMark-bali.below4";
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (1723,0);
+},
+{
+name = bottom;
+pos = (1783,-430);
+},
+{
+name = top;
+pos = (937,577);
+}
+);
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (627,-1094);
+ref = cecek_tengah;
+scale = (0.8825,0.9139);
+},
+{
+ref = "ra-bali.below4";
+}
+);
+width = 1552;
+}
+);
+subCategory = Nonspacing;
+}

@@ -27,4 +27,5 @@ ref = "ekara-bali";
 width = 790;
 }
 );
+subCategory = Nonspacing;
 }

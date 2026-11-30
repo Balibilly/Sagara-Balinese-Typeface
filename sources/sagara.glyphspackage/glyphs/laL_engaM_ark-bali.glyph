@@ -20,5 +20,6 @@ ref = "la-bali.below";
 width = 999;
 }
 );
+subCategory = Nonspacing;
 unicode = 6972;
 }
