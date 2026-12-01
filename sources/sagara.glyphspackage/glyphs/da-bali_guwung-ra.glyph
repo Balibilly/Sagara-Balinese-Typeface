@@ -12,7 +12,7 @@ ref = "da-bali";
 },
 {
 alignment = -1;
-pos = (61,0);
+pos = (841,0);
 ref = "ra-bali.below";
 }
 );

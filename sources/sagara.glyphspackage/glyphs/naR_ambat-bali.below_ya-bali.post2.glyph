@@ -6,23 +6,23 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (538,617);
+pos = (-452,617);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (552,0);
+pos = (-8,0);
 ref = "ya-bali.post2";
 },
 {
 alignment = -1;
-pos = (0,1);
+pos = (-1041,1);
 ref = "naRambat-bali.below";
 }
 );
-width = 1302;
+width = 182;
 }
 );
 subCategory = "";

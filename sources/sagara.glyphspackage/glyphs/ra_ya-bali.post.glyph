@@ -6,37 +6,38 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (992,0);
+pos = (-78,0);
 },
 {
 name = bottom;
-pos = (1232,-580);
+pos = (162,-580);
 },
 {
 name = top;
-pos = (638,577);
+pos = (-432,577);
 }
 );
 layerId = m01;
 shapes = (
 {
-pos = (204,0);
+pos = (-866,0);
 ref = belakang;
 },
 {
 closed = 1;
 nodes = (
-(1200,-580,l),
-(1232,-580,l),
-(1232,32,l),
-(1200,32,l)
+(130,-580,l),
+(162,-580,l),
+(162,32,l),
+(130,32,l)
 );
 },
 {
+pos = (-1070,0);
 ref = "ra-ya-depan";
 }
 );
-width = 1332;
+width = 182;
 }
 );
 subCategory = "";

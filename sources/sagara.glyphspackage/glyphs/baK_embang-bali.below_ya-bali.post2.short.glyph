@@ -6,31 +6,31 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (947,-601);
+pos = (-13,-601);
 },
 {
 name = bottom;
-pos = (1011,-829);
+pos = (160,-516);
 },
 {
 name = top;
-pos = (549,617);
+pos = (-411,617);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (470,0);
+pos = (-10,0);
 ref = "ya-bali.post2.short";
 },
 {
 alignment = -1;
-pos = (0,-1);
+pos = (-960,-1);
 ref = "baKembang-bali.below";
 }
 );
-width = 1220;
+width = 180;
 }
 );
 subCategory = "";

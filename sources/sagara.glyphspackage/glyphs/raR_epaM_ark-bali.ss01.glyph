@@ -5,30 +5,31 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (1059,0);
+pos = (54,0);
 },
 {
 name = bottom;
-pos = (1038,-267);
+pos = (50,-267);
 },
 {
 name = top;
-pos = (441,617);
+pos = (-394,617);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (239,-521);
+pos = (-791,-521);
 ref = cecek_tengah;
 scale = (0.8825,0.9139);
 },
 {
+pos = (10,0);
 ref = "ra-bali.below.ss01";
 }
 );
-width = 932;
+width = 82;
 }
 );
 subCategory = Nonspacing;

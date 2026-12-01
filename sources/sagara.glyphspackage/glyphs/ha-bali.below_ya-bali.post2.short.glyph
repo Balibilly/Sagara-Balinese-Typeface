@@ -6,31 +6,31 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (809,-601);
+pos = (-21,-601);
 },
 {
 name = bottom;
-pos = (873,-810);
+pos = (152,-516);
 },
 {
 name = top;
-pos = (415,636);
+pos = (-415,636);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (332,0);
+pos = (-18,0);
 ref = "ya-bali.post2.short";
 },
 {
 alignment = -1;
-pos = (0,2);
+pos = (-830,2);
 ref = "ha-bali.below";
 }
 );
-width = 1082;
+width = 162;
 }
 );
 subCategory = "";

@@ -6,7 +6,7 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (1423,0);
+pos = (1199,0);
 },
 {
 name = bottom;

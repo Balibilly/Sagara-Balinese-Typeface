@@ -52,10 +52,6 @@ nodes = (
 {
 pos = (-231,-605);
 ref = belakang;
-},
-{
-pos = (-220,0);
-ref = "ra-bali.below2";
 }
 );
 width = 897;

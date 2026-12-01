@@ -1,4 +1,5 @@
 {
+category = Letter;
 glyphname = "taling-bali";
 layers = (
 {
@@ -48,6 +49,6 @@ nodes = (
 width = 583;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 unicode = 6974;
 }

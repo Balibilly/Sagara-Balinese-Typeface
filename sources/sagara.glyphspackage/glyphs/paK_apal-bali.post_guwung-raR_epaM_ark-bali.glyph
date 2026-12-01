@@ -11,16 +11,16 @@ ref = "paKapal-bali.post";
 },
 {
 alignment = -1;
-pos = (-180,-1);
+pos = (595,-1);
 ref = "raRepaMark-bali.below01";
 },
 {
 closed = 1;
 nodes = (
-(616,-60,l),
+(612,-60,l),
 (644,-60,l),
 (644,264,l),
-(616,264,l)
+(612,264,l)
 );
 }
 );

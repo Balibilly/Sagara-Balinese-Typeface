@@ -1,44 +1,44 @@
 {
-category = Letter;
+category = Mark;
 glyphname = "ya-bali.post2";
 layers = (
 {
 anchors = (
 {
 name = _bottom;
-pos = (477,-601);
+pos = (-4,-601);
 },
 {
 name = bottom;
-pos = (650,-822);
+pos = (169,-822);
 },
 {
 name = top;
-pos = (142,617);
+pos = (-339,617);
 }
 );
 layerId = m01;
 shapes = (
 {
-pos = (-378,0);
+pos = (-859,0);
 ref = belakang;
 },
 {
 closed = 1;
 nodes = (
-(618,-1076,l),
-(650,-1076,l),
-(650,81,l),
-(618,81,l)
+(137,-1076,l),
+(169,-1076,l),
+(169,81,l),
+(137,81,l)
 );
 },
 {
-pos = (-60,0);
+pos = (-541,0);
 ref = "ya-bali-post";
 }
 );
-width = 750;
+width = 279;
 }
 );
-subCategory = "";
+subCategory = Nonspacing;
 }

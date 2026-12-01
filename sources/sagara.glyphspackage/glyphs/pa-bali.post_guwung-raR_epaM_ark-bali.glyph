@@ -11,7 +11,7 @@ ref = "pa-bali.post";
 },
 {
 alignment = -1;
-pos = (23,27);
+pos = (535,27);
 ref = "raRepaMark-bali.belowGempelan";
 }
 );

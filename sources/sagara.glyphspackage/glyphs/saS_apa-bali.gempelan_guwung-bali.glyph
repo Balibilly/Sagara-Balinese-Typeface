@@ -11,7 +11,7 @@ ref = "saSapa-bali.post";
 },
 {
 alignment = -1;
-pos = (27,27);
+pos = (539,27);
 ref = "ra-bali.belowGempelan";
 }
 );

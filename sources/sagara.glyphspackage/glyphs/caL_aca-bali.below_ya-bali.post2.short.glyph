@@ -6,30 +6,30 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (953,-601);
+pos = (-17,-601);
 },
 {
 name = bottom;
-pos = (1017,-829);
+pos = (156,-516);
 },
 {
 name = top;
-pos = (569,617);
+pos = (-401,617);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (476,0);
+pos = (-14,0);
 ref = "ya-bali.post2.short";
 },
 {
-pos = (0,-604);
+pos = (-970,-604);
 ref = "caLaca-bali";
 }
 );
-width = 1226;
+width = 176;
 }
 );
 subCategory = "";

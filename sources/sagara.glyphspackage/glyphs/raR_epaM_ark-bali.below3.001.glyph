@@ -5,22 +5,22 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (1723,0);
+pos = (-65,0);
 },
 {
 name = bottom;
-pos = (1783,-430);
+pos = (55,-430);
 },
 {
 name = top;
-pos = (1277,577);
+pos = (-803,577);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (657,-1136);
+pos = (-1193,-1136);
 ref = cecek_tengah;
 scale = (0.8825,0.9139);
 },

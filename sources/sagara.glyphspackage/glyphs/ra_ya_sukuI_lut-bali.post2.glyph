@@ -6,50 +6,50 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (992,0);
+pos = (-78,0);
 },
 {
 name = bottom;
-pos = (1148,-315);
+pos = (78,-315);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (204,0);
+pos = (-866,0);
 ref = belakang;
 },
 {
 closed = 1;
 nodes = (
-(1200,-687,l),
-(1232,-687,l),
-(1232,32,l),
-(1200,32,l)
+(130,-687,l),
+(162,-687,l),
+(162,32,l),
+(130,32,l)
 );
 },
 {
 alignment = -1;
-pos = (0,-457);
+pos = (-1070,-457);
 ref = "ra-ya-depan";
 },
 {
-pos = (1055,-482);
+pos = (-15,-482);
 ref = "sukuIlut-bali.alt";
 scale = (0.8661,0.8933);
 },
 {
 closed = 1;
 nodes = (
-(1092,-527,l),
-(1124,-527,l),
-(1124,192,l),
-(1092,192,l)
+(21,-519,l),
+(53,-519,l),
+(53,200,l),
+(21,200,l)
 );
 }
 );
-width = 1510;
+width = 180;
 }
 );
 subCategory = "";

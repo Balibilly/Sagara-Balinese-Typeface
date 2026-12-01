@@ -1,37 +1,37 @@
 {
-category = Mark;
+category = Letter;
 glyphname = "nya-bali.below_ya-bali.post2.short";
 layers = (
 {
 anchors = (
 {
 name = _bottom;
-pos = (1563,-601);
+pos = (-17,-601);
 },
 {
 name = bottom;
-pos = (1627,-829);
+pos = (156,-516);
 },
 {
 name = top;
-pos = (825,617);
+pos = (-589,617);
 }
 );
 layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (1086,0);
+pos = (-14,0);
 ref = "ya-bali.post2.short";
 },
 {
 alignment = -1;
-pos = (0,1);
+pos = (-1580,1);
 ref = "nya-bali.below";
 }
 );
-width = 1836;
+width = 176;
 }
 );
-subCategory = Nonspacing;
+subCategory = "";
 }

@@ -6,15 +6,16 @@ layers = (
 layerId = m01;
 shapes = (
 {
+alignment = -1;
 ref = "nya-bali";
 },
 {
 alignment = -1;
-pos = (1523,0);
+pos = (1483,0);
 ref = "tedung-bali";
 }
 );
-width = 1663;
+width = 2145;
 }
 );
 subCategory = "";

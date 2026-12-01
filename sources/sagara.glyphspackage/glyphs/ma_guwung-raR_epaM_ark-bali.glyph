@@ -10,7 +10,7 @@ alignment = -1;
 ref = "ma-bali";
 },
 {
-pos = (-79,0);
+pos = (695,0);
 ref = "raRepaMark-bali.below01";
 }
 );

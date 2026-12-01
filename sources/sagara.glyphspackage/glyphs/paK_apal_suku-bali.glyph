@@ -1,0 +1,39 @@
+{
+category = Letter;
+glyphname = "paKapal_suku-bali";
+layers = (
+{
+anchors = (
+{
+name = bottom;
+pos = (601,0);
+},
+{
+name = top;
+pos = (282,617);
+}
+);
+layerId = m01;
+shapes = (
+{
+ref = "eight-bali";
+},
+{
+pos = (236,0);
+ref = "suku-bali";
+},
+{
+closed = 1;
+nodes = (
+(569,-5,l),
+(601,-5,l),
+(601,163,l),
+(569,163,l)
+);
+}
+);
+width = 843;
+}
+);
+subCategory = "";
+}
