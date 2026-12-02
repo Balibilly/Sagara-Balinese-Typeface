@@ -78,7 +78,7 @@ nodes = (
 ref = "na-atass";
 }
 );
-width = 1412;
+width = 1362;
 }
 );
 subCategory = "";

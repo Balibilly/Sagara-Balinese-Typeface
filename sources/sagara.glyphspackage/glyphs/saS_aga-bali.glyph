@@ -24,7 +24,7 @@ pos = (105,-50);
 ref = cecek_tengah;
 }
 );
-width = 1074;
+width = 1064;
 }
 );
 subCategory = "";

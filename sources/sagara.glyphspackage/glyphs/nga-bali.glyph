@@ -43,7 +43,7 @@ pos = (175,0);
 ref = lurus;
 }
 );
-width = 1106;
+width = 1066;
 },
 {
 associatedMasterId = m01;
@@ -54,7 +54,7 @@ shapes = (
 ref = "ga-bali";
 }
 );
-width = 1104;
+width = 1064;
 },
 {
 associatedMasterId = m01;

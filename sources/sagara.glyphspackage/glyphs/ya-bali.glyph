@@ -84,7 +84,7 @@ nodes = (
 );
 }
 );
-width = 1077;
+width = 1037;
 },
 {
 associatedMasterId = m01;

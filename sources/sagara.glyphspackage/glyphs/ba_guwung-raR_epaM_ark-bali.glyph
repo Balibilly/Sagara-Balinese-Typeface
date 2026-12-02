@@ -10,11 +10,12 @@ alignment = -1;
 ref = "ba-bali";
 },
 {
-pos = (1202,0);
+alignment = -1;
+pos = (1140,0);
 ref = "raRepaMark-bali.below04";
 }
 );
-width = 1291;
+width = 1252;
 }
 );
 metricLeft = "ba-bali";

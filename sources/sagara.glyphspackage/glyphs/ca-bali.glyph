@@ -29,7 +29,7 @@ ref = "na-depan";
 ref = "ca-bawah";
 }
 );
-width = 926;
+width = 886;
 },
 {
 associatedMasterId = m01;

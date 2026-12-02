@@ -14,7 +14,7 @@ pos = (657,-1);
 ref = "ra-bali.below01";
 }
 );
-width = 810;
+width = 770;
 }
 );
 metricLeft = "pa-bali";

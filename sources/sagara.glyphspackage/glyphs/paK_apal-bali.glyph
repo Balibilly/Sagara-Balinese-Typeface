@@ -6,11 +6,11 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (601,0);
+pos = (541,0);
 },
 {
 name = top;
-pos = (282,617);
+pos = (222,617);
 }
 );
 layerId = m01;
@@ -19,7 +19,7 @@ shapes = (
 ref = "eight-bali";
 }
 );
-width = 843;
+width = 673;
 }
 );
 subCategory = "";

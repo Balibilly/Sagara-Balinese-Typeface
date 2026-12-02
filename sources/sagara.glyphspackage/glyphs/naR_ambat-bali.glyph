@@ -63,7 +63,7 @@ pos = (144,0);
 ref = spc_bawah;
 }
 );
-width = 1129;
+width = 1089;
 }
 );
 subCategory = "";

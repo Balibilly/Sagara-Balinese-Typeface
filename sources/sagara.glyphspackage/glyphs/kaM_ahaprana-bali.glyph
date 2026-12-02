@@ -101,7 +101,7 @@ nodes = (
 ref = "na-atass";
 }
 );
-width = 1306;
+width = 890;
 }
 );
 subCategory = "";

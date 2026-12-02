@@ -78,7 +78,7 @@ pos = (-35,0);
 ref = "nya-belakang";
 }
 );
-width = 1440;
+width = 1400;
 }
 );
 subCategory = "";

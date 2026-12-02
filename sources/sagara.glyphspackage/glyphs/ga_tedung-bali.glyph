@@ -73,7 +73,7 @@ nodes = (
 ref = "depan-2";
 }
 );
-width = 1476;
+width = 1416;
 }
 );
 subCategory = "";

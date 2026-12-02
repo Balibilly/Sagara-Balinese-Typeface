@@ -64,7 +64,7 @@ ref = "la-depan";
 ref = "depan-2";
 }
 );
-width = 1480;
+width = 1430;
 }
 );
 subCategory = "";

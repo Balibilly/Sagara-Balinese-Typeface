@@ -1,5 +1,5 @@
 {
-category = Mark;
+category = Letter;
 glyphname = "ya-bali.post2.short";
 layers = (
 {
@@ -40,5 +40,5 @@ ref = "ya-bali-post";
 width = 280;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 }

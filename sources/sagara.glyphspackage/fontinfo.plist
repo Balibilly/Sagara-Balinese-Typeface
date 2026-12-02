@@ -1003,9 +1003,24 @@ code = "lookup Tundun-Aksara-Gantungan {
 	pos @TundunAksara @Aksara2' <100 0 100 0> @Gantungan4;
 	pos @TundunAksara @Aksara2' <150 0 150 0> @Gantungan5;
 	pos @TundunAksara @Aksara2' <150 0 150 0> @Gantungan6;
-	pos @TundunAksara @Aksara2' <180 0 180 0> @Gantungan7;
+	pos @TundunAksara @Aksara2' <320 0 180 0> @Gantungan7;
 
 	pos @TundunAksara @Aksara3' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @Aksara3' <110 0 110 0> @Gantungan4;
+	pos @TundunAksara @Aksara3' <160 0 160 0> @Gantungan5;
+	pos @TundunAksara @Aksara3' <180 0 180 0> @Gantungan6;
+	pos @TundunAksara @Aksara3' <350 0 350 0> @Gantungan7;
+
+	pos @TundunAksara @Aksara4' <70 0 70 0> @Gantungan3;
+	pos @TundunAksara @Aksara4' <110 0 110 0> @Gantungan4;
+	pos @TundunAksara @Aksara4' <160 0 160 0> @Gantungan5;
+	pos @TundunAksara @Aksara4' <200 0 200 0> @Gantungan6;
+	pos @TundunAksara @Aksara4' <240 0 240 0> @Gantungan7;
+
+	pos @TundunAksara @Aksara4' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @Aksara4' <100 0 100 0> @Gantungan4;
+	pos @TundunAksara @Aksara4' <150 0 150 0> @Gantungan5;
+	pos @TundunAksara @Aksara4' <200 0 200 0> @Gantungan6;
 } Tundun-Aksara-Gantungan;
 ";
 tag = dist;
@@ -1016,7 +1031,7 @@ fontMaster = (
 guides = (
 {
 angle = 90;
-pos = (812,78);
+pos = (1282,70);
 },
 {
 pos = (1169,-726);
@@ -1030,7 +1045,7 @@ pos = (152,646);
 },
 {
 angle = 90;
-pos = (752,443);
+pos = (1563,407);
 },
 {
 pos = (222,959);
@@ -1083,6 +1098,14 @@ pos = (1200,-1161);
 {
 angle = 90;
 pos = (644,401);
+},
+{
+angle = 90;
+pos = (752,443);
+},
+{
+angle = 90;
+pos = (812,78);
 }
 );
 id = m01;

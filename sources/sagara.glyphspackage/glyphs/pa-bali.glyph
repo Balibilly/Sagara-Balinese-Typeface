@@ -57,7 +57,7 @@ pos = (0,591);
 ref = "depan-1";
 }
 );
-width = 810;
+width = 770;
 },
 {
 associatedMasterId = m01;
