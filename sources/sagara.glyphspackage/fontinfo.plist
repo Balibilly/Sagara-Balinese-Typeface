@@ -1017,10 +1017,17 @@ code = "lookup Tundun-Aksara-Gantungan {
 	pos @TundunAksara @Aksara4' <200 0 200 0> @Gantungan6;
 	pos @TundunAksara @Aksara4' <240 0 240 0> @Gantungan7;
 
-	pos @TundunAksara @Aksara4' <50 0 50 0> @Gantungan3;
-	pos @TundunAksara @Aksara4' <100 0 100 0> @Gantungan4;
-	pos @TundunAksara @Aksara4' <150 0 150 0> @Gantungan5;
-	pos @TundunAksara @Aksara4' <200 0 200 0> @Gantungan6;
+	pos @TundunAksara @Aksara5' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @Aksara5' <110 0 110 0> @Gantungan4;
+	pos @TundunAksara @Aksara5' <160 0 160 0> @Gantungan5;
+	pos @TundunAksara @Aksara5' <200 0 200 0> @Gantungan6;
+	pos @TundunAksara @Aksara5' <230 0 230 0> @Gantungan7;
+
+	pos @TundunAksara @Aksara6' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @Aksara6' <110 0 110 0> @Gantungan4;
+	pos @TundunAksara @Aksara6' <160 0 160 0> @Gantungan5;
+	pos @TundunAksara @Aksara6' <200 0 200 0> @Gantungan6;
+	pos @TundunAksara @Aksara6' <230 0 230 0> @Gantungan7;
 } Tundun-Aksara-Gantungan;
 ";
 tag = dist;
