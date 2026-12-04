@@ -23,5 +23,5 @@ ref = "pa-bali.post";
 width = 682;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 }
