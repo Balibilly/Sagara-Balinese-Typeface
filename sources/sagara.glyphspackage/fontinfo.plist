@@ -993,8 +993,8 @@ tag = calt;
 {
 code = "lookup Tundun-Aksara-Gantungan {
 	pos @TundunAksara @Aksara1' <50 0 50 0> @Gantungan2;
-	pos @TundunAksara @Aksara1' <150 0 150 0> @Gantungan3;
-	pos @TundunAksara @Aksara1' <200 0 200 0> @Gantungan4;
+	pos @TundunAksara @Aksara1' <100 0 100 0> @Gantungan3;
+	pos @TundunAksara @Aksara1' <150 0 150 0> @Gantungan4;
 	pos @TundunAksara @Aksara1' <200 0 200 0> @Gantungan5;
 	pos @TundunAksara @Aksara1' <250 0 250 0> @Gantungan6;
 	pos @TundunAksara @Aksara1' <320 0 320 0> @Gantungan7;
@@ -1002,33 +1002,67 @@ code = "lookup Tundun-Aksara-Gantungan {
 	pos @TundunAksara @Aksara2' <50 0 50 0> @Gantungan3;
 	pos @TundunAksara @Aksara2' <100 0 100 0> @Gantungan4;
 	pos @TundunAksara @Aksara2' <150 0 150 0> @Gantungan5;
-	pos @TundunAksara @Aksara2' <150 0 150 0> @Gantungan6;
+	pos @TundunAksara @Aksara2' <250 0 250 0> @Gantungan6;
 	pos @TundunAksara @Aksara2' <320 0 180 0> @Gantungan7;
 
 	pos @TundunAksara @Aksara3' <50 0 50 0> @Gantungan3;
 	pos @TundunAksara @Aksara3' <110 0 110 0> @Gantungan4;
 	pos @TundunAksara @Aksara3' <160 0 160 0> @Gantungan5;
-	pos @TundunAksara @Aksara3' <180 0 180 0> @Gantungan6;
+	pos @TundunAksara @Aksara3' <250 0 250 0> @Gantungan6;
 	pos @TundunAksara @Aksara3' <350 0 350 0> @Gantungan7;
 
-	pos @TundunAksara @Aksara4' <70 0 70 0> @Gantungan3;
-	pos @TundunAksara @Aksara4' <110 0 110 0> @Gantungan4;
-	pos @TundunAksara @Aksara4' <160 0 160 0> @Gantungan5;
-	pos @TundunAksara @Aksara4' <200 0 200 0> @Gantungan6;
-	pos @TundunAksara @Aksara4' <240 0 240 0> @Gantungan7;
+	pos @TundunAksara @Aksara4' <50 0 50 0> @Gantungan4;
+	pos @TundunAksara @Aksara4' <110 0 110 0> @Gantungan5;
+	pos @TundunAksara @Aksara4' <160 0 160 0> @Gantungan6;
+	pos @TundunAksara @Aksara4' <250 0 250 0> @Gantungan7;
 
-	pos @TundunAksara @Aksara5' <50 0 50 0> @Gantungan3;
-	pos @TundunAksara @Aksara5' <110 0 110 0> @Gantungan4;
-	pos @TundunAksara @Aksara5' <160 0 160 0> @Gantungan5;
-	pos @TundunAksara @Aksara5' <200 0 200 0> @Gantungan6;
-	pos @TundunAksara @Aksara5' <230 0 230 0> @Gantungan7;
+	pos @TundunAksara @Aksara5' <50 0 50 0> @Gantungan5;
+	pos @TundunAksara @Aksara5' <110 0 110 0> @Gantungan6;
+	pos @TundunAksara @Aksara5' <160 0 160 0> @Gantungan7;
 
-	pos @TundunAksara @Aksara6' <50 0 50 0> @Gantungan3;
-	pos @TundunAksara @Aksara6' <110 0 110 0> @Gantungan4;
-	pos @TundunAksara @Aksara6' <160 0 160 0> @Gantungan5;
-	pos @TundunAksara @Aksara6' <200 0 200 0> @Gantungan6;
-	pos @TundunAksara @Aksara6' <230 0 230 0> @Gantungan7;
+	pos @TundunAksara @Aksara6' <50 0 50 0> @Gantungan6;
+	pos @TundunAksara @Aksara6' <110 0 110 0> @Gantungan7;
+	
+	pos @TundunAksara @Aksara7' <200 0 200 0> @Gantungan7;
+
 } Tundun-Aksara-Gantungan;
+
+lookup Tundun-Uluning-Aksara-Gantungan {
+	pos @TundunAksara @UluningAksara @Aksara1' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @UluningAksara @Aksara1' <100 0 100 0> @Gantungan4;
+	pos @TundunAksara @UluningAksara @Aksara1' <150 0 150 0> @Gantungan5;
+	pos @TundunAksara @UluningAksara @Aksara1' <0 0 0 0> @Gantungan6;
+	pos @TundunAksara @UluningAksara @Aksara1' <300 0 300 0> @Gantungan7;
+
+	pos @TundunAksara @UluningAksara @Aksara2' <50 0 50 0> @Gantungan3;
+	pos @TundunAksara @UluningAksara @Aksara2' <80 0 80 0> @Gantungan4;
+	pos @TundunAksara @UluningAksara @Aksara2' <100 0 100 0> @Gantungan5;
+	pos @TundunAksara @UluningAksara @Aksara2' <0 0 0 0> @Gantungan6;
+	pos @TundunAksara @UluningAksara @Aksara2' <250 0 250 0> @Gantungan7;
+
+	pos @TundunAksara @UluningAksara @Aksara3' <0 0 0 0> @Gantungan3;
+	pos @TundunAksara @UluningAksara @Aksara3' <0 0 0 0> @Gantungan4;
+	pos @TundunAksara @UluningAksara @Aksara3' <0 0 0 0> @Gantungan5;
+	pos @TundunAksara @UluningAksara @Aksara3' <0 0 0 0> @Gantungan6;
+	pos @TundunAksara @UluningAksara @Aksara3' <150 0 150 0> @Gantungan7;
+
+	pos @TundunAksara @UluningAksara @Aksara4' <0 0 0 0> @Gantungan3;
+	pos @TundunAksara @UluningAksara @Aksara4' <0 0 0 0> @Gantungan4;
+	pos @TundunAksara @UluningAksara @Aksara4' <100 0 100 0> @Gantungan5;
+	pos @TundunAksara @UluningAksara @Aksara4' <0 0 0 0> @Gantungan6;
+	pos @TundunAksara @UluningAksara @Aksara4' <150 0 150 0> @Gantungan7;
+
+	pos @TundunAksara @UluningAksara @Aksara5' <0 0 0 0> @Gantungan6;
+	pos @TundunAksara @UluningAksara @Aksara5' <150 0 150 0> @Gantungan7;
+
+	pos @TundunAksara @UluningAksara @Aksara6' <0 0 0 0> @Gantungan7;
+	
+	pos @TundunAksara @UluningAksara @Aksara7' <0 0 0 0> @Gantungan7;
+} Tundun-Uluning-Aksara-Gantungan;
+
+lookup Tundun-Aksara-Gantungan-Guwuung {
+	pos @TundunAksara @Aksara1' <300 0 300 0> @Gantungan1 ra-bali.below1;
+} Tundun-Aksara-Gantungan-Guwuung;
 ";
 tag = dist;
 }
@@ -1097,7 +1131,7 @@ pos = (146,617);
 pos = (1202,9);
 },
 {
-pos = (1204,70);
+pos = (1204,81);
 },
 {
 pos = (1200,-1161);
