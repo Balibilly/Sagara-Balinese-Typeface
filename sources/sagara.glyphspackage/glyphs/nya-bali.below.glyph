@@ -5,11 +5,11 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (1199,0);
+pos = (1564,0);
 },
 {
 name = bottom;
-pos = (1350,-619);
+pos = (1570,-619);
 },
 {
 name = top;

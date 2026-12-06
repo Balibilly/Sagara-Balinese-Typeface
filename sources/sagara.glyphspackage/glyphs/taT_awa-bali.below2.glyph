@@ -1,5 +1,5 @@
 {
-category = Mark;
+category = Letter;
 glyphname = "taTawa-bali.below2";
 layers = (
 {
@@ -19,5 +19,5 @@ scale = (0.596,0.596);
 width = 102;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 }

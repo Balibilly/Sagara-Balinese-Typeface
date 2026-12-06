@@ -1,5 +1,5 @@
 {
-category = Mark;
+category = Letter;
 glyphname = "ra-bali.below05";
 layers = (
 {
@@ -44,5 +44,5 @@ nodes = (
 width = 65;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 }

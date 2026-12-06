@@ -1,12 +1,12 @@
 {
-category = Mark;
+category = Letter;
 glyphname = "ra-bali.below3";
 layers = (
 {
 anchors = (
 {
 name = _bottom;
-pos = (-34,-300);
+pos = (-26,-200);
 },
 {
 name = bottom;
@@ -44,5 +44,5 @@ nodes = (
 width = 74;
 }
 );
-subCategory = Nonspacing;
+subCategory = Spacing;
 }

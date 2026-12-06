@@ -23,7 +23,7 @@ shapes = (
 ref = "nya-bali.below";
 },
 {
-pos = (1232,-187);
+pos = (1452,-187);
 ref = "sukuIlut-bali.below";
 }
 );
