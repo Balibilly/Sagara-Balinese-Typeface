@@ -7,15 +7,14 @@ layerId = m01;
 shapes = (
 {
 alignment = -1;
-pos = (89,0);
 ref = "nya-bali";
 },
 {
-pos = (1696,0);
+pos = (1607,0);
 ref = "raRepaMark-bali.below05";
 }
 );
-width = 1712;
+width = 1717;
 }
 );
 metricLeft = "nya-bali";
