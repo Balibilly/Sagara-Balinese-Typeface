@@ -509,7 +509,7 @@ name = GuwungRa;
 }
 );
 date = "2026-09-14 06:34:53 +0000";
-familyName = "New Font";
+familyName = "Sagara | Test export";
 featurePrefixes = (
 {
 automatic = 1;
@@ -1525,7 +1525,7 @@ pos = -200;
 );
 name = Regular;
 userData = {
-GSCornerRadius = 20;
+GSCornerRadius = 0;
 GSOffsetHorizontal = 16;
 GSOffsetMakeStroke = 1;
 GSOffsetVertical = 16;

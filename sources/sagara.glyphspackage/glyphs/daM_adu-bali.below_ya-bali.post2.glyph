@@ -18,7 +18,7 @@ ref = "ya-bali.post2";
 },
 {
 alignment = -1;
-pos = (-800,-1);
+pos = (-812,-1);
 ref = "daMadu-bali.below";
 }
 );
