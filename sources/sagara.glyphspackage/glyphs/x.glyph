@@ -7,6 +7,31 @@ layers = (
 layerId = m01;
 shapes = (
 {
+closed = 1;
+nodes = (
+(55,0,l),
+(190,202,l),
+(307,0,l),
+(397,0,l),
+(241,271,l),
+(396,500,l),
+(364,500,l),
+(226,297,l),
+(109,500,l),
+(19,500,l),
+(176,228,l),
+(23,0,l)
+);
+}
+);
+width = 416;
+},
+{
+associatedMasterId = m01;
+layerId = "BE885314-35E8-4E08-8C85-D8240BE63757";
+name = "9 Dec 26 13.34";
+shapes = (
+{
 closed = 0;
 nodes = (
 (395,3,ls),

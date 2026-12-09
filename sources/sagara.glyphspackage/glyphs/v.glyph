@@ -9,6 +9,26 @@ shapes = (
 {
 closed = 1;
 nodes = (
+(245,0,l),
+(393,500,l),
+(361,500,l),
+(227,48,l),
+(109,500,l),
+(19,500,l),
+(150,0,l)
+);
+}
+);
+width = 412;
+},
+{
+associatedMasterId = m01;
+layerId = "678C04AE-B3EB-497E-B126-6DE7A7334F2D";
+name = "9 Dec 26 13.25";
+shapes = (
+{
+closed = 1;
+nodes = (
 (149,3,ls),
 (150,1,o),
 (151,0,o),
