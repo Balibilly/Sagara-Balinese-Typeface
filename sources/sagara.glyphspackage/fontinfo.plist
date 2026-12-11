@@ -731,10 +731,6 @@ lookup sukuKembungCenik {
 	sub [@Gantungan] wa-bali.below' by wa-bali.below2;
 } sukuKembungCenik;
 
-lookup GuwungGede {
-	sub [@AksaraJimbar] ra-bali.below' by ra-bali.below.ss01;
-	sub [@AksaraJimbar] raRepaMark-bali' by raRepaMark-bali.ss01;
-} GuwungGede;
 
 lookup blwf_GantunganNya {
 	sub nya-bali ha-bali.below by nya_ha-bali.below;
@@ -772,6 +768,7 @@ lookup belowFix {
 	sub nya_la-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by la-bali.below2;
 	sub nya_ba-bali.below' [suku-bali.below sukuIlut-bali.below wa-bali.below2 taTawa-bali.below2 la-bali.below] by nya_ba-bali.below2;
 } belowFix;
+
 
 lookup LigaturGantunganSukuIlutCenik {
 	sub ba-bali.below sukuIlut-bali.below by ba-bali.below_sukuIlut-bali.below;
@@ -862,7 +859,7 @@ lookup Guwung_Ligatur {
     sub sa-bali ra-bali.below by sa-bali_guwung-ra;
     sub saSapa-bali ra-bali.below by saSapa-bali_guwung-ra;
     sub wa-bali ra-bali.below by wa-bali_guwung-ra;
-    sub la-bali ra-bali.below by la-bali_guwung-ra;
+	sub la-bali ra-bali.below by la-bali_guwung-ra;
     sub ma-bali ra-bali.below by ma-bali_guwung-ra;
     sub ga-bali ra-bali.below by ga-bali_guwung-ra;
     sub gaGora-bali ra-bali.below by gaGora_tedung-bali;
