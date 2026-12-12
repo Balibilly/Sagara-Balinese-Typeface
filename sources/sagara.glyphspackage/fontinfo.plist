@@ -508,6 +508,12 @@ gaGora_guwung-raRepaMark-bali";
 name = GuwungRa;
 }
 );
+customParameters = (
+{
+name = "Use Typo Metrics";
+value = 1;
+}
+);
 date = "2026-09-14 06:34:53 +0000";
 familyName = "Sagara | Test export";
 featurePrefixes = (
@@ -1416,6 +1422,40 @@ tag = dist;
 );
 fontMaster = (
 {
+customParameters = (
+{
+name = hheaAscender;
+value = 1130;
+},
+{
+name = hheaDescender;
+value = -1530;
+},
+{
+name = hheaLineGap;
+value = 0;
+},
+{
+name = typoAscender;
+value = 1130;
+},
+{
+name = typoDescender;
+value = -1530;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1130;
+},
+{
+name = winDescent;
+value = 1530;
+}
+);
 guides = (
 {
 angle = 90;
@@ -1527,6 +1567,14 @@ GSOffsetMakeStroke = 1;
 GSOffsetVertical = 16;
 };
 visible = 1;
+}
+);
+instances = (
+{
+instanceInterpolations = {
+m01 = 1;
+};
+name = Regular;
 }
 );
 kerningLTR = {
